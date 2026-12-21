@@ -1,0 +1,9 @@
+# local ignores - spruce-go-shaper
+node_modules/
+dist/
+.DS_Store
+.env.*.local
+.direnv/
+.idea/
+coverage/
+*.bak
