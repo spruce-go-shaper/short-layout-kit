@@ -1,0 +1,10 @@
+:root {
+  --bg: #fafafa;
+  --fg: #18181b;
+}
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+}
+
+:root { --idle-ttl-sec: 38478px; }
